@@ -1,7 +1,7 @@
 ### Introduction
 The pipeline is our way of managing state and which action the AUV should be taking at any moment. The pipeline is implemented in the `triton_pipeline` package, with associated interfaces being defined in `triton_interfaces`.
 ### Terminology
-* **pipeline type** - A set of nodes which aim to complete a certain task
+* **pipeline type** - A set of ROS2 component nodes which aim to complete a certain task
 * **pipeline**- A ROS2 component node container meant to hold nodes associated to a pipeline type
 * **pipeline manager** - A ROS2 standalone node for configuring and running the pipeline
 * **pipeline sequence manager** - A ROS2 standalone node for managing the order of task to run in the pipeline
