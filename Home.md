@@ -1,5 +1,5 @@
 ## Introduction
-Welcome to the `triton` wiki! Make sure to follow similar conventions as existing documentation and commit all used assets to `triton/assets`.
+Welcome to the `triton` wiki! Make sure to follow similar conventions as existing documentation and commit all used assets to `triton/assets`. Note that it is **your** responsibility to update/modify existing documentation if you have made changes which require this!
 ## Design
 * [The Pipeline](https://github.com/ubc-subbots/triton/wiki/The-Pipeline)
 * [Waypoint Markers](https://github.com/ubc-subbots/triton/wiki/Waypoint-Markers)
