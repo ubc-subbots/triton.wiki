@@ -6,7 +6,7 @@ This serves as a document outlining the design of the firmware systems, which in
 - **Teensy** - A USB-based microcontroller which can run Arduino scripts
 - **Teensyduino** - A software add-on used to run Arduino scripts on a teensy
 - **micro-ros** - A library containing ROS nodes to interface between a microcontroller and CPU in ROS
-- **PWM/I2C** - Protocols used in sensor to microcontroller communication
+- **I2C** - Protocol used in sensor-to-microcontroller communication
 - **Docker Compose** - A container platform used to run and orchestrate instances of operating systems
 
 ## Resources
@@ -28,4 +28,4 @@ For the Teensy firmware, we make use of the `micro-ros` library to communicate d
 5. Repeat
 
 Below is a diagram showcasing this design
-![Firmware System](https://github.com/ubc-subbots/triton/blob/master/assets/firmware-design.drawio.png)
+![Firmware System](https://github.com/ubc-subbots/triton/blob/master/assets/firmware-system-draw-io.drawio.png?raw=true)
