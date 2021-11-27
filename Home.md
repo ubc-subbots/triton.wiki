@@ -1,6 +1,7 @@
 ## Introduction
 Welcome to the `triton` wiki! Make sure to follow similar conventions as existing documentation and commit all used assets to `triton/assets`. Note that it is **your** responsibility to update/modify existing documentation if you have made changes which require this!
 ## Design
+* [Firmware Architecture](https://github.com/ubc-subbots/triton/wiki/Firmware-Architecture)
 * [System Architecture](https://github.com/ubc-subbots/triton/wiki/System-Architecture)
 * [The Pipeline](https://github.com/ubc-subbots/triton/wiki/The-Pipeline)
 * [Waypoint Markers](https://github.com/ubc-subbots/triton/wiki/Waypoint-Markers)
