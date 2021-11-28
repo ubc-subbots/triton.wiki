@@ -31,4 +31,4 @@ For the Teensy firmware, we make use of the `micro-ros` library to communicate d
 5. Repeat
 
 Below is a diagram showcasing this design
-![Firmware System](https://github.com/ubc-subbots/triton/blob/master/assets/firmware-system-draw-io.drawio.png?raw=true)
+![Firmware System](https://github.com/ubc-subbots/triton/blob/master/assets/firmware-system-draw-io.drawio%20(2).png)
