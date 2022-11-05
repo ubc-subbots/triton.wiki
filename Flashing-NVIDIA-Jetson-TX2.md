@@ -1,6 +1,7 @@
 Introduction
 ----
 The goal of this tutorial is to reinstall the Ubuntu Linux OS on the TX2, for reasons such as starting from scratch or upgrading. 
+
 Requirements
 ----
 You will need the following:
