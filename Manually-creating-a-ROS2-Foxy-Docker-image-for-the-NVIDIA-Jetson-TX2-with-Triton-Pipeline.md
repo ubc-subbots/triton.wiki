@@ -1,3 +1,5 @@
+# This page is deprecated and contains very little useful information. Refer to docker-ros2 for up-to-date information.
+
 Requirements
 ----------
  - NVIDIA Jetson TX2 flashed to the correct version according to the guide on our Wiki
