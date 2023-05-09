@@ -50,3 +50,4 @@ Note: You will be asked to login to your NVIDIA account every time you run SDK M
     * Install everything
     * When it prompts you to flash the TX2, select `Automatic Setup` as we are not in Recovery Mode. The IP Address is most likely `192.168.55.1` and username/password should be `subbots`.
     * You will need an HDMI monitor and USB keyboard and mouse after flashing is complete to complete first time user setup, then go back to SDK Manager to complete installation.
+6. Running `sudo apt update` then `sudo apt upgrade` is probably a good idea.
