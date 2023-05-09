@@ -5,7 +5,7 @@ The goal of this tutorial is to reinstall the Ubuntu Linux OS on the TX2, for re
 Requirements
 ----
 You will need the following:
-- x86_64 computer running Ubuntu 16.04, 18.04, 20.04 (I am using Kubuntu 20.04). According to NVIDIA you can also use CentOS or RHEL, but you will need to use your distribution's package manager instead of `apt`.
+- x86_64 computer running Linux with Docker support (I am using Kubuntu 20.04). Ubuntu-based distribution is recommended.
 - NVIDIA Jetson TX2
 - Network Connectivity for your computer (Wi-Fi or wired) and Jetson TX2 (through wired Ethernet) 
 - Ethernet cable
