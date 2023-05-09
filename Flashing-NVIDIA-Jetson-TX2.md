@@ -13,6 +13,10 @@ You will need the following:
 - HDMI display
 - USB Keyboard/Mouse (will need a USB hub if no using one wireless receiver for both)
 
+If your computer is running Ubuntu 18.04
+----
+In this case, Docker is not necessary and you can install and run SDK Manager directly on the computer with GUI. The instructions below are not necessary (but will still work). Refer to step 3 below for choosing the correct version, and step 5 for the installation. 
+
 Installing
 ----
 Note: this guide is partly based on the tutorial found [here](https://www.bojankomazec.com/2021/01/installing-jetpack-on-jetson-tx2-from.html). 
@@ -41,10 +45,8 @@ Note: You will be asked to login to your NVIDIA account every time you run SDK M
 1. Connect power to TX2, connect microUSB to computer. Turn on the board.
 2. Check whether the board is connected: `docker run -it --privileged -v /dev/bus/usb:/dev/bus/usb/ -v /dev:/dev -v /media/$USER:/media/nvidia:slave --rm sdkmanager --listconnected all`
 3. Check the versions available for install: `docker run -it --privileged -v /dev/bus/usb:/dev/bus/usb/ -v /dev:/dev -v /media/$USER:/media/nvidia:slave --rm sdkmanager --query`. Pick the largest common version number between this list and the [container version list](https://github.com/dusty-nv/jetson-containers). Use [this website](https://www.stereolabs.com/blog/nvidia-jetson-l4t-and-jetpack-support/) to convert between the L4T and JetPack version. As of writing this is 32.7.1 and 4.6.1
-4. Perform the installation with this command `docker run -it --privileged -v /dev/bus/usb:/dev/bus/usb/ -v /dev:/dev -v /media/$USER:/media/nvidia:slave --network host sdkmanager --cli install --logintype devzone --product Jetson --version 4.6.2 --targetos Linux --host --target JETSON_TX2_TARGETS --flash all --license accept --staylogin true`, swapping the `4.6.2` version to the version you wish to flash.
+4. Perform the installation with this command `docker run -it --privileged -v /dev/bus/usb:/dev/bus/usb/ -v /dev:/dev -v /media/$USER:/media/nvidia:slave --network host sdkmanager --cli install --logintype devzone --product Jetson --version 4.6.2 --targetos Linux --host --target JETSON_TX2_TARGETS --flash all --license accept --staylogin true`, swapping the `4.6.2` version to the version you wish to flash. **NOTE:** `--host` might not be necessary, but I have not tested it.
 5. Follow the instructions in the SDK Manager, keeping the following in mind:
     * Install everything
     * When it prompts you to flash the TX2, select `Automatic Setup` as we are not in Recovery Mode. The IP Address is most likely `192.168.55.1` and username/password should be `subbots`.
     * You will need an HDMI monitor and USB keyboard and mouse after flashing is complete to complete first time user setup, then go back to SDK Manager to complete installation.
-
-TBD: Information on installing to carrier board BSP.
