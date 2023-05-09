@@ -1,6 +1,6 @@
 Introduction
 ----
-The goal of this tutorial is to reinstall the Ubuntu Linux OS on the TX2, for reasons such as starting from scratch or upgrading. 
+The goal of this tutorial is to reinstall the Ubuntu Linux OS on the TX2, for reasons such as starting from scratch or upgrading. This tutorial is for installing the TX2 on the development board, not on carrier board.
 
 Requirements
 ----
