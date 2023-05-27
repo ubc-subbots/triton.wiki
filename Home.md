@@ -6,6 +6,9 @@ Welcome to the `triton` wiki! Make sure to follow similar conventions as existin
 * [The Pipeline](https://github.com/ubc-subbots/triton/wiki/The-Pipeline)
 * [Waypoint Markers](https://github.com/ubc-subbots/triton/wiki/Waypoint-Markers)
 ## Guides
-* TODO
+### NVIDIA Jetson TX2
+#### Flashing the board
+* [On Development Board](https://github.com/ubc-subbots/triton/wiki/Flashing-TX2-on-development-board)
+* [On Orbitty Carrier](https://github.com/ubc-subbots/triton/wiki/Flashing-TX2-on-Orbitty)
 ## Resources
 * You can make diagrams using [draw.io](https://app.diagrams.net/), make sure to save the image and raw xml file to `triton/assets`
