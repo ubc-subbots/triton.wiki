@@ -6,7 +6,7 @@ Requirements
 ----
 You will need the following:
 - x86_64 computer running Linux with Docker support (I am using Kubuntu 20.04). Ubuntu-based distribution is recommended.
-- NVIDIA Jetson TX2
+- NVIDIA Jetson TX2 installed on the Connect Tech Orbitty Carrier Board
 - Network Connectivity for your computer (Wi-Fi or wired) and Jetson TX2 (through wired Ethernet) 
 - Ethernet cable
 - Micro USB cable
@@ -15,7 +15,7 @@ You will need the following:
 
 If your computer is running Ubuntu 18.04
 ----
-In this case, you will not need to install an Ubuntu 18.04 virtual machine nor will you need to use the Docker SDK Manager for installing Jetson SDK Components. Instead, you will perform all operations in your computer's OS directly. However, the procedure is similar. The following instructions will also still work.
+In this case, you will not need to install an Ubuntu 18.04 virtual machine nor will you need to use the Docker SDK Manager for installing Jetson SDK Components. Instead, you will perform all operations in your computer's OS directly, and using the .deb SDK Manager. Alternatively, you may still follow these instructions.
 
 Overview
 ----
